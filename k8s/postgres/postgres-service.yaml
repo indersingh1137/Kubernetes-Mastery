@@ -1,0 +1,22 @@
+# Kubernetes Service for PostgreSQL
+#
+# Provides a stable internal endpoint for PostgreSQL.
+# PostgreSQL is accessible inside the Kubernetes cluster.
+
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: postgresql
+  namespace: kubernetes-mastery
+
+spec:
+  type: ClusterIP
+
+  selector:
+    app: postgresql
+
+  ports:
+    - protocol: TCP
+      port: 5432
+      targetPort: 5432
