@@ -43,4 +43,8 @@ spec:
       storage: 5Gi
 
   # Bind this PVC to the PostgreSQL PersistentVolume.
+
   volumeName: postgresql-pv
+
+  volumeName: postgresql-pv
+
